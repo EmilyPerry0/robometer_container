@@ -2,6 +2,10 @@ Bootstrap: docker
 From: pytorch/pytorch:2.8.0-cuda12.8-cudnn9-runtime
 
 %post
+    apt-get update
+    DEBIAN_FRONTEND=noninteractive apt-get install -y git
+    rm -rf /var/lib/apt/lists/*
+
     git clone https://github.com/robometer/robometer.git
     cd robometer
     uv sync
