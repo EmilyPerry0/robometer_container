@@ -8,6 +8,7 @@ From: pytorch/pytorch:2.8.0-cuda12.8-cudnn9-runtime
     pip install uv
     rm -rf /var/lib/apt/lists/*
 
+    cd /opt
     git clone https://github.com/robometer/robometer.git
     cd robometer
     uv sync
