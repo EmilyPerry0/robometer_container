@@ -4,7 +4,6 @@ From: pytorch/pytorch:2.8.0-cuda12.8-cudnn9-runtime
 %post
     apt-get update
     DEBIAN_FRONTEND=noninteractive apt-get install -y git
-    which python3
     export PATH=/opt/conda/bin:$PATH
     pip install uv
     rm -rf /var/lib/apt/lists/*
