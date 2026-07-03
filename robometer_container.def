@@ -1,0 +1,10 @@
+Bootstrap: docker
+From: pytorch/pytorch:2.8.0-cuda12.8-cudnn9-runtime
+
+%post
+    git clone https://github.com/robometer/robometer.git
+    cd robometer
+    uv sync
+
+%labels
+    Author Emily
