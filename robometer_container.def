@@ -12,7 +12,7 @@ From: python:3.10-slim
 
     pip install uv
     export UV_PROJECT_ENVIRONMENT=/opt/robometer/.venv
-    uv sync --extra robometer --frozen
+    uv sync --extra robometer
 
 %labels
     Author Emily
