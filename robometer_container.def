@@ -16,5 +16,10 @@ From: python:3.10-slim
     export UV_PROJECT_ENVIRONMENT=/opt/robometer/.venv
     uv sync --extra robometer
 
+    export HF_HUB_ENABLE_HF_TRANSFER=1
+    /opt/robometer/.venv/bin/hf download robometer/Robometer-4B --local-dir /opt/models/Robometer-4B
+
+    sed -i 's/use_unsloth: *true/use_unsloth: false/' /opt/models/Robometer-4B/config.yaml
+
 %labels
     Author Emily
